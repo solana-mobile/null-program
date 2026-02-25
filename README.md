@@ -19,4 +19,4 @@ Expected hashes:
 
 The discrepancy is due to `solana-verify` truncating trailing zeroes prior to hashing.
 
-The [Null Program .so file](./null_program.so) is included, but you should build and verify it yourself.
+The [null_program.so](./null_program.so) file is included, but you should build and verify it yourself.

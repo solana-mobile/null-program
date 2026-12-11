@@ -10,4 +10,7 @@ crate-type = ["cdylib"]
 
 [dependencies]
 # Hack to get solana verified builds to work.
-solana-program = { version = "3.0.0", optional = true }
+solana-program = { version = "6.0.0", optional = true }
+
+[workspace.metadata.cli]
+solana = "4.3.0"
